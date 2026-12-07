@@ -1,60 +1,99 @@
-demoner1115
+
+# demoner1115
 
 <p align="center">
   <img src="banner.svg" width="100%" alt="Developer Banner">
-</p>Software Development · Systems · Robotics
+</p>
 
-I'm interested in understanding how software and hardware work, designing systems, and building things from the ground up.
-
-I prefer practical engineering, clean architecture, and learning by doing.
+<p align="center">
+  <b>Software Development · Systems · Robotics</b>
+</p>
 
 ---
 
-About
+## About
+
+I'm a developer interested in understanding how software and hardware work.
+
+I enjoy designing systems, experimenting with new technologies, and building projects from the ground up.
 
 - Interested in software engineering and system architecture
 - Working with Python and C++
-- Exploring databases, APIs, and backend development
+- Exploring backend development, databases, and APIs
 - Developing AI applications and robotics projects
 - Interested in embedded systems and cybersecurity
 
-Technologies
+---
 
-Languages
+## Technologies
 
-"Python" (https://img.shields.io/badge/Python-555B45?style=flat-square&logo=python&logoColor=white)
-"C++" (https://img.shields.io/badge/C++-555B45?style=flat-square&logo=cplusplus&logoColor=white)
+### Programming Languages
 
-Development
+<p>
+  <img src="https://img.shields.io/badge/Python-555B45?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C++-555B45?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+</p>
 
-"SQLite" (https://img.shields.io/badge/SQLite-555B45?style=flat-square&logo=sqlite&logoColor=white)
-"Git" (https://img.shields.io/badge/Git-555B45?style=flat-square&logo=git&logoColor=white)
-"PySide6" (https://img.shields.io/badge/PySide6-555B45?style=flat-square&logo=qt&logoColor=white)
+### Software & Development
 
-Hardware & Engineering
+<p>
+  <img src="https://img.shields.io/badge/SQLite-555B45?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Git-555B45?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-555B45?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/PySide6-555B45?style=flat-square&logo=qt&logoColor=white" alt="PySide6">
+</p>
 
-"Arduino" (https://img.shields.io/badge/Arduino-555B45?style=flat-square&logo=arduino&logoColor=white)
-"ESP32" (https://img.shields.io/badge/ESP32-555B45?style=flat-square&logo=espressif&logoColor=white)
-"Fusion 360" (https://img.shields.io/badge/Fusion_360-555B45?style=flat-square&logo=autodesk&logoColor=white)
+### Hardware & Engineering
 
-Projects
-
-Project| Description
-JUVIS| Personal AI assistant
-LUCY| Local AI research environment
-FLATHEAD| Quadruped robotics
-DESKTOP_AI| Interactive desktop character
-CodeOS| Custom software environment
-
-Currently Working On
-
-- Backend development and database architecture
-- AI agents and local AI systems
-- Embedded programming
-- Robotics and mechanical design
+<p>
+  <img src="https://img.shields.io/badge/Arduino-555B45?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
+  <img src="https://img.shields.io/badge/ESP32-555B45?style=flat-square&logo=espressif&logoColor=white" alt="ESP32">
+  <img src="https://img.shields.io/badge/Fusion_360-555B45?style=flat-square&logo=autodesk&logoColor=white" alt="Fusion 360">
+</p>
 
 ---
 
-Build it. Test it. Understand it.
+## Projects
 
-<sub>Personal development log · demoner1115</sub>
+### JUVIS
+Personal AI assistant with memory, tools, and task automation.
+
+### LUCY
+Local AI research and development environment.
+
+### FLATHEAD
+A custom quadruped robotics project focused on mechanical design and embedded control.
+
+### DESKTOP_AI
+An interactive desktop character with animation and AI interaction.
+
+### CodeOS
+A custom software environment and system development experiment.
+
+---
+
+## Current Interests
+
+- Backend architecture and database design
+- AI agents and local AI systems
+- C++ and Python development
+- Embedded programming
+- Robotics and mechanical engineering
+- Cybersecurity
+
+---
+
+## Development Philosophy
+
+```text
+Understand the system.
+Design the solution.
+Build the project.
+Test and improve.
+```
+
+---
+
+<p align="center">
+  <sub>Personal Development Log / demoner1115</sub>
+</p>
