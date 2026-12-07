@@ -1,45 +1,55 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="1200" height="280" viewBox="0 0 1200 280">
+     width="1200" height="300" viewBox="0 0 1200 300">
 
-  <rect width="1200" height="280" fill="#171916"/>
+  <rect width="1200" height="300" fill="#171916"/>
 
-  <g stroke="#343A30" stroke-width="1" fill="none">
-    <path d="M0 220 H1200"/>
-    <path d="M0 45 H1200"/>
-    <path d="M850 45 V220"/>
-    <path d="M880 45 V220"/>
+  <g stroke="#343A30" stroke-width="1">
+    <path d="M0 48H1200 M0 250H1200" fill="none"/>
   </g>
 
-  <g fill="#A3B18A" font-family="monospace">
-    <text x="65" y="80" font-size="15">
-      DEVELOPER / ENGINEERING
-    </text>
-    <text x="65" y="155" font-size="58"
-          font-weight="bold" fill="#E5E7DF">
-      demoner1115
-    </text>
-    <text x="68" y="195" font-size="19">
-      Software. Systems. Robotics.
-    </text>
-    <text x="65" y="250" font-size="13">
-      PYTHON // C++ // SQL // EMBEDDED
-    </text>
-  </g>
+  <text x="65" y="85" fill="#A3B18A"
+        font-family="monospace" font-size="16">
+    UNIX WORKSTATION / DEVELOPER LOG
+  </text>
 
-  <g stroke="#A3B18A" fill="none" stroke-width="2">
-    <rect x="930" y="90" width="145" height="100"/>
-    <path d="M950 115 H1055 M950 135 H1030 M950 155 H1045"/>
-    <path d="M1000 190 V215 M970 215 H1030"/>
-  </g>
+  <text x="65" y="155" fill="#E5E7DF"
+        font-family="monospace" font-size="62"
+        font-weight="bold">
+    demoner1115
+  </text>
 
-  <text x="950" y="75" fill="#A3B18A"
+  <text x="68" y="198" fill="#A3B18A"
+        font-family="monospace" font-size="23">
+    Software &amp; Engineering
+  </text>
+
+  <text x="68" y="232" fill="#858B7C"
+        font-family="monospace" font-size="15">
+    Python // C++ // Systems // Robotics
+  </text>
+
+  <rect x="870" y="75" width="260" height="140"
+        fill="#20241D" stroke="#68745A"/>
+
+  <text x="890" y="105" fill="#A3B18A"
+        font-family="monospace" font-size="14">
+    root@developer:~
+  </text>
+
+  <text x="890" y="140" fill="#E5E7DF"
+        font-family="monospace" font-size="14">
+    $ ./build.sh
+  </text>
+
+  <text x="890" y="175" fill="#A3B18A"
+        font-family="monospace" font-size="13">
+    BUILD SUCCESSFUL_
+  </text>
+
+  <text x="65" y="280" fill="#68745A"
         font-family="monospace" font-size="12">
-    SYSTEM.LOG
+    PERSONAL DEVELOPMENT LOG / 2026
   </text>
 
-  <text x="950" y="175" fill="#A3B18A"
-        font-family="monospace" font-size="10">
-    RUNNING...
-  </text>
 </svg>
